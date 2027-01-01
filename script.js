@@ -85,3 +85,6 @@ function handleFormSubmit(e) {
     showToast('Dzięki za wiadomość! Formularz działa poprawnie.');
     e.target.reset();
 }
+
+// 7. obsłua roku
+document.getElementById("copyright-year").textContent = new Date().getFullYear();
